@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLIDBASE GH — Building Materials, Artisans & Land</title>
+  <meta name="description" content="Premium building materials, construction services, and verified land in Ghana.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <a href="tel:+233535891464">&#9742; +233 53 589 1464</a>
+        <a href="https://wa.me/233535891464" target="_blank" rel="noopener"><span class="gold-dot">WhatsApp:</span> +233 53 589 1464</a>
+        <span>&#128205; Spintex Road, Accra, Ghana</span>
+      </div>
+      <div class="top-bar-right">
+        <select id="user-theme-select" class="user-theme-select" aria-label="Change theme">
+          <option value="light">Theme: Light</option>
+          <option value="dark">Theme: Dark</option>
+          <option value="gold">Theme: Gold</option>
+        </select>
+        <a href="track.html"><strong>Track My Order &rarr;</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">SB</span>
+        <span data-brand-name>SOLIDBASE GH</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="services.html">Services</a>
+        <a href="land.html">Land</a>
+        <a href="quote.html">Get Free Quote</a>
+        <a href="track.html">Track My Order</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Auto-Slide Top Promo Banner Slider -->
+  <section class="promo-slider" aria-label="Promotions">
+    <div class="promo-track" id="promo-track"></div>
+    <button class="promo-arrow promo-prev" id="promo-prev" aria-label="Previous banner">&#10094;</button>
+    <button class="promo-arrow promo-next" id="promo-next" aria-label="Next banner">&#10095;</button>
+    <div class="promo-dots" id="promo-dots"></div>
+  </section>
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow">SOLIDBASE GH</p>
+          <h1 id="hero-title">Premium Materials For Homes, Shops, and Big Projects</h1>
+          <p class="lead">Direct site delivery across Accra, Kasoa, Tema &amp; beyond. Order quality Ghacem cement, steel, roofing, finishing supplies, skilled artisans, and verified land.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Explore Materials</a>
+            <a href="https://wa.me/233535891464" target="_blank" rel="noopener" class="btn btn-outline-gold">WhatsApp Us</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img id="hero-image" src="images/hero.jpg" alt="Solidbase GH warehouse and modern home">
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Grid Rows (Bengy Style 5 Per Row) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Building Materials — Buying Grid</h2>
+          <a href="shop.html" class="link">All 11 Categories &rarr;</a>
+        </div>
+        <div id="home-product-rows"></div>
+      </div>
+    </section>
+
+    <!-- Services Row -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <h2>Skilled Artisans &amp; Services</h2>
+          <a href="services.html" class="link">View all 9 services &rarr;</a>
+        </div>
+        <div class="grid-5" id="home-services-row"></div>
+      </div>
+    </section>
+
+    <!-- Land Row -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Verified Land For Sale</h2>
+          <a href="land.html" class="link">Book Free Inspection &rarr;</a>
+        </div>
+        <div class="grid-5" id="home-land-row"></div>
+      </div>
+    </section>
+
+    <!-- Fast Delivery -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="delivery-box">
+          <div>
+            <p class="eyebrow">Fast Site Delivery</p>
+            <h2 style="color:#fff;">We deliver directly to your site</h2>
+            <p class="lead" style="color:#d4d4d8;">Same-day dispatch across Accra, Kasoa, Adenta, Spintex, and Dodowa. Free delivery on 50+ bags of Ghacem Cement.</p>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1rem;">
+              <a href="shop.html" class="btn">Shop Materials</a>
+              <a href="quote.html" class="btn btn-outline-gold">Get Free Quote</a>
+            </div>
+          </div>
+          <div class="delivery-media">
+            <img src="images/truck.jpg" alt="Solidbase Materials delivery truck on site">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How E Dey Work -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>How It Dey Works</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Add to Cart</h3>
+            <p class="card-desc">Browse our 11 material categories, select services, or pick a land plot for inspection.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Fill Form</h3>
+            <p class="card-desc">No sign up or login needed. Enter your name, phone, site address, and payment method to get your Order ID (e.g. SB-001).</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Track Order</h3>
+            <p class="card-desc">Use your Phone Number + Order ID anytime to track delivery, assigned artisan, land inspection, and payment status.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Track My Order Box & Contact / WhatsApp -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="track-box">
+          <div class="section-head">
+            <h2>Track My Order</h2>
+            <span class="card-desc">Demo: Phone <strong>0241234567</strong> | Order ID <strong>SB-001</strong></span>
+          </div>
+          <form id="quick-track-form" class="track-form-row">
+            <div class="form-group" style="margin:0;">
+              <label for="qt-phone">Phone Number</label>
+              <input id="qt-phone" required placeholder="0241234567">
+            </div>
+            <div class="form-group" style="margin:0;">
+              <label for="qt-order">Order ID</label>
+              <input id="qt-order" required placeholder="SB-001">
+            </div>
+            <button type="submit" class="btn">Track Now</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 data-brand-name>SOLIDBASE GH</h4>
+          <p>Premium building materials, skilled construction artisans, and verified land across Ghana.</p>
+          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:0.85rem;">
+            <a class="btn btn-small" href="https://wa.me/233535891464" target="_blank" rel="noopener">WhatsApp Us</a>
+            <a class="btn btn-outline-gold btn-small" href="quote.html">Send Inquiry</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop / Categories</a></li>
+            <li><a href="services.html">Services / Book a Worker</a></li>
+            <li><a href="land.html">Land For Sale</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="quote.html">Get Free Quote</a></li>
+            <li><a href="track.html">Track My Order</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="admin.html">Owner Admin Dashboard</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact &amp; Location</h4>
+          <ul class="footer-links">
+            <li>Phone: +233 53 589 1464</li>
+            <li>Email: sales@solidbasematerialsgh.com</li>
+            <li>Location: Spintex Road, Accra, Ghana</li>
+            <li>Payments: MTN MoMo, Telecel, AirtelTigo, Cash, Bank, Card</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> SOLIDBASE GH. All rights reserved.</span>
+        <span>Built for Mobile &amp; Desktop</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Buttons (Right Side) -->
+  <div class="floating-actions" aria-label="Quick contact">
+    <a class="fab fab-wa" href="https://wa.me/233535891464" target="_blank" rel="noopener" title="WhatsApp Us">WA</a>
+    <a class="fab fab-fb" href="https://facebook.com" target="_blank" rel="noopener" title="Facebook">FB</a>
+    <a class="fab fab-call" href="tel:+233535891464" title="Call Us">CALL</a>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your Cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">&times;</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">GHS 0</strong></div>
+      <button class="btn btn-block" data-checkout>Proceed to Request Form / Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Request / Checkout / Booking Modal -->
+  <div class="modal-backdrop" id="request-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title" style="margin:0;">Request Service / Place Order</h3>
+        <button class="icon-btn" data-modal-close aria-label="Close modal">&times;</button>
+      </div>
+      <p id="modal-summary" class="card-desc" style="margin-bottom:0.85rem;"></p>
+      <div class="payment-notice" id="modal-payment-flow"></div>
+      <form id="request-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="req-name">Name</label>
+            <input id="req-name" required placeholder="Kwame Mensah">
+          </div>
+          <div class="form-group">
+            <label for="req-phone">Phone Number</label>
+            <input id="req-phone" required placeholder="024 000 0000">
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="req-email">E-Mail</label>
+            <input id="req-email" type="email" required placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="req-address">Your Address / Site Location</label>
+            <input id="req-address" required placeholder="East Legon, Accra">
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="req-service">Service / Request Type</label>
+            <select id="req-service">
+              <option>Material Delivery</option>
+              <option>Painting</option>
+              <option>Tiling</option>
+              <option>Carpentry</option>
+              <option>Plumbing</option>
+              <option>Electrical</option>
+              <option>Roofing</option>
+              <option>POP</option>
+              <option>Building</option>
+              <option>Renovation</option>
+              <option>Land Inspection</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="req-payment">Payment Method</label>
+            <select id="req-payment">
+              <option>MTN MoMo</option>
+              <option>Telecel Cash</option>
+              <option>AirtelTigo Money</option>
+              <option>Pay on Delivery</option>
+              <option>Bank Transfer</option>
+              <option>Card Payment</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-block">Request Service / Place Order / Book Inspection</button>
+      </form>
+      <div id="req-result"></div>
+    </div>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
